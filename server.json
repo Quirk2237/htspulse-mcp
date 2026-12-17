@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.htspulse/mcp",
+  "description": "10-digit US HTSUS classifier with stacked Sec 301/232/IEEPA/USMCA duties & CBP CROSS rulings.",
+  "version": "0.1.0",
+  "websiteUrl": "https://htspulse.com",
+  "repository": {
+    "url": "https://github.com/Quirk2237/htspulse-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://htspulse.com/mcp"
+    }
+  ]
+}

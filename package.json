@@ -1,0 +1,49 @@
+{
+  "name": "htspulse-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for live 10-digit US HTSUS classification, stacked Chapter 99 duties (Section 301, 232, IEEPA, USMCA), and CBP CROSS ruling citations.",
+  "type": "module",
+  "bin": {
+    "htspulse-mcp": "./bin/htspulse-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "glama.json"
+  ],
+  "scripts": {
+    "start": "node ./bin/htspulse-mcp.mjs",
+    "test": "node ./test/smoke.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hts",
+    "htsus",
+    "tariff",
+    "us-tariffs",
+    "customs",
+    "section-301",
+    "section-232",
+    "usmca",
+    "usitc",
+    "cbp-cross",
+    "landed-cost",
+    "trade-compliance"
+  ],
+  "author": "JJ Coleman <jj@htspulse.com>",
+  "license": "MIT",
+  "homepage": "https://htspulse.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Quirk2237/htspulse-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Quirk2237/htspulse-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
